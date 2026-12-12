@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Versões fixadas de propósito (explicado no README, seção "Versões"):
+    - AGP 9.3 e Kotlin 2.2.10 são os mesmos do projeto de referência da disciplina (AC322B_MediaTracker);
+      o Kotlin vem embutido no AGP 9.3, então os plugins de Kotlin seguem a mesma versão.
+    - kotlinx-serialization 1.12+ e Coil 3.5+ foram compilados com Kotlin 2.4+, que o Kotlin 2.2 não lê.
+    - Compose BOM 2026.11+ exige compileSdk 37.1; o projeto usa compileSdk 37.
+    Só esses avisos de "versão mais nova disponível" são ignorados; qualquer outro aviso continua valendo.
+-->
+<lint>
+    <issue id="AndroidGradlePluginVersion">
+        <ignore regexp="com\.android\.application" />
+    </issue>
+    <issue id="GradleDependency">
+        <ignore regexp="androidx\.compose:compose-bom" />
+    </issue>
+    <issue id="NewerVersionAvailable">
+        <ignore regexp="org\.jetbrains\.kotlin\.plugin\.(compose|serialization)" />
+        <ignore regexp="org\.jetbrains\.kotlinx:kotlinx-serialization-json" />
+        <ignore regexp="io\.coil-kt\.coil3:coil-(compose|network-okhttp)" />
+    </issue>
+</lint>

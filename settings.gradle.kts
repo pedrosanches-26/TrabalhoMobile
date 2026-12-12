@@ -14,6 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "PratoDaSemana"
-
-// Parcial (Android Views + XML + Intent explícita)
 include(":app")

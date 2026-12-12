@@ -1,25 +1,102 @@
 <resources>
     <string name="app_name">Prato da Semana</string>
-    <string name="header_title">Prato da Semana</string>
-    <string name="header_subtitle">Planeje as refeições da sua semana</string>
-    <string name="logo_description">Logotipo do aplicativo Prato da Semana</string>
-    <string name="summary_format">%1$d receitas • %2$d no plano</string>
-    <string name="filter_only_planned">Somente planejadas</string>
-    <string name="empty_planned">Você ainda não adicionou nenhuma receita ao plano.</string>
-    <string name="badge_planned">No plano</string>
-    <string name="recipe_image_description">Foto ilustrativa do prato %1$s</string>
-    <string name="meta_format">%1$s • %2$s • %3$s</string>
-    <string name="area_unknown">Origem não informada</string>
-    <string name="prep_time_format">%1$d min</string>
-    <string name="prep_time_unknown">Tempo não informado</string>
-    <string name="measure_unknown">a gosto</string>
-    <string name="section_ingredients">Ingredientes</string>
-    <string name="section_instructions">Modo de preparo</string>
-    <string name="ingredients_progress">%1$d de %2$d ingredientes em casa</string>
-    <string name="ingredients_hint">Marque o que você já tem em casa</string>
-    <string name="action_add_to_plan">Adicionar ao plano da semana</string>
-    <string name="action_remove_from_plan">Remover do plano</string>
-    <string name="action_back">Voltar à lista</string>
-    <string name="status_planned">✔ Esta receita está no seu plano</string>
-    <string name="status_not_planned">Esta receita ainda não está no plano</string>
+
+    <!-- Ações -->
+    <string name="action_retry">Tentar novamente</string>
+    <string name="action_back">Voltar</string>
+    <string name="action_open_plan">Abrir meu plano da semana</string>
+    <string name="action_open_recipe">ver detalhes da receita</string>
+    <string name="action_clear_search">Limpar busca</string>
+    <string name="action_plan_recipe">Agendar</string>
+    <string name="action_save_plan">Salvar no plano</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="action_browse_recipes">Buscar receitas</string>
+    <string name="action_remove_meal">Remover %1$s do plano</string>
+
+    <!-- Erros -->
+    <string name="error_title">Algo deu errado</string>
+    <string name="error_no_connection">Sem conexão com a internet. Verifique sua rede e tente de novo.</string>
+    <string name="error_not_found">Esta receita não foi encontrada. Ela pode ter sido removida.</string>
+    <string name="error_unexpected">Não foi possível carregar os dados agora. Tente de novo em instantes.</string>
+
+    <!-- Textos padrão para valores opcionais -->
+    <string name="cuisine_unknown">Origem não informada</string>
+    <string name="time_minutes">%1$d min</string>
+    <string name="time_unknown">Tempo não informado</string>
+    <string name="rating_value">Nota %1$s de 5</string>
+    <string name="rating_unknown">Sem avaliação</string>
+    <string name="recipe_meta">%1$s · %2$s</string>
+
+    <!-- Dias da semana -->
+    <string name="weekday_monday">Segunda</string>
+    <string name="weekday_tuesday">Terça</string>
+    <string name="weekday_wednesday">Quarta</string>
+    <string name="weekday_thursday">Quinta</string>
+    <string name="weekday_friday">Sexta</string>
+    <string name="weekday_saturday">Sábado</string>
+    <string name="weekday_sunday">Domingo</string>
+
+    <!-- Tela 1: receitas -->
+    <string name="recipes_title">Receitas</string>
+    <string name="recipes_loading">Buscando receitas…</string>
+    <string name="recipes_empty_title">Nenhuma receita encontrada</string>
+    <string name="recipes_empty_message">Não há receitas para “%1$s”. Tente outro nome, como “pasta” ou “chicken”.</string>
+    <string name="recipes_empty_catalog">Nenhuma receita está disponível agora. Tente de novo mais tarde.</string>
+    <string name="search_label">Buscar receita</string>
+    <string name="search_placeholder">Ex.: pizza, chicken, salad</string>
+    <plurals name="recipes_count">
+        <item quantity="one">%1$d receita</item>
+        <item quantity="many">%1$d receitas</item>
+        <item quantity="other">%1$d receitas</item>
+    </plurals>
+
+    <!-- Tela 2: detalhes -->
+    <string name="detail_title">Detalhes da receita</string>
+    <string name="detail_loading">Carregando receita…</string>
+    <string name="recipe_image_description">Foto do prato %1$s</string>
+    <string name="detail_extra">%1$s · %2$s · %3$s</string>
+    <plurals name="detail_servings">
+        <item quantity="one">%1$d porção</item>
+        <item quantity="many">%1$d porções</item>
+        <item quantity="other">%1$d porções</item>
+    </plurals>
+    <string name="detail_servings_unknown">Porções não informadas</string>
+    <string name="detail_difficulty_unknown">Dificuldade não informada</string>
+    <string name="detail_ingredients">Ingredientes</string>
+    <string name="detail_no_ingredients">A lista de ingredientes não foi informada.</string>
+    <string name="detail_ingredient_item">• %1$s</string>
+    <string name="detail_instructions">Modo de preparo</string>
+    <string name="detail_no_instructions">O modo de preparo não foi informado.</string>
+    <string name="detail_step_number">%1$d.</string>
+
+    <!-- Tela 3: formulário -->
+    <string name="form_title">Agendar refeição</string>
+    <string name="form_day_label">Em qual dia?</string>
+    <string name="form_servings_label">Porções</string>
+    <string name="form_servings_hint">Quantas pessoas vão comer (de 1 a 20)</string>
+    <string name="form_note_label">Observação (opcional)</string>
+    <string name="form_note_counter">%1$d/%2$d</string>
+    <string name="form_error_day_required">Escolha um dia da semana.</string>
+    <string name="form_error_servings_required">Informe o número de porções.</string>
+    <string name="form_error_servings_range">Informe um número de %1$d a %2$d.</string>
+    <string name="form_error_note_too_long">Observação longa demais (limite: %1$d).</string>
+    <string name="form_save_error">Não foi possível salvar no plano. Tente de novo.</string>
+
+    <!-- Tela 4: plano -->
+    <string name="plan_title">Meu plano da semana</string>
+    <string name="plan_loading">Carregando seu plano…</string>
+    <string name="plan_empty_title">Seu plano está vazio</string>
+    <string name="plan_empty_message">Busque uma receita e toque em “Agendar” para adicioná-la a um dia da semana.</string>
+    <string name="plan_removed">Refeição removida do plano</string>
+    <string name="plan_note">Obs.: %1$s</string>
+    <plurals name="plan_count">
+        <item quantity="one">%1$d refeição planejada</item>
+        <item quantity="many">%1$d refeições planejadas</item>
+        <item quantity="other">%1$d refeições planejadas</item>
+    </plurals>
+    <plurals name="plan_servings">
+        <item quantity="one">%1$d porção</item>
+        <item quantity="many">%1$d porções</item>
+        <item quantity="other">%1$d porções</item>
+    </plurals>
 </resources>
