@@ -6,6 +6,7 @@ import androidx.datastore.core.handlers.ReplaceFileCorruptionHandler
 import androidx.datastore.dataStoreFile
 import br.com.pratodasemana.data.local.MealPlanRecord
 import br.com.pratodasemana.data.local.MealPlanSerializer
+import br.com.pratodasemana.data.local.RecipeTranslations
 import br.com.pratodasemana.data.remote.RecipeApi
 import br.com.pratodasemana.data.repository.DataStoreMealPlanRepository
 import br.com.pratodasemana.data.repository.DefaultRecipeRepository
@@ -25,6 +26,8 @@ import java.util.concurrent.TimeUnit
  */
 class AppContainer(context: Context) {
 
+    private val appContext = context.applicationContext
+
     private val json = Json { ignoreUnknownKeys = true }
 
     private val okHttpClient = OkHttpClient.Builder()
@@ -42,10 +45,15 @@ class AppContainer(context: Context) {
     private val mealPlanDataStore = DataStoreFactory.create(
         serializer = MealPlanSerializer,
         corruptionHandler = ReplaceFileCorruptionHandler { MealPlanRecord() },
-        produceFile = { context.applicationContext.dataStoreFile("meal_plan.json") },
+        produceFile = { appContext.dataStoreFile("meal_plan.json") },
     )
 
-    val recipeRepository: RecipeRepository = DefaultRecipeRepository(recipeApi, Dispatchers.IO)
+    private val recipeTranslations = RecipeTranslations(json) {
+        appContext.assets.open("receitas_pt.json").bufferedReader().use { it.readText() }
+    }
+
+    val recipeRepository: RecipeRepository =
+        DefaultRecipeRepository(recipeApi, recipeTranslations, Dispatchers.IO)
 
     val mealPlanRepository: MealPlanRepository = DataStoreMealPlanRepository(mealPlanDataStore)
 }

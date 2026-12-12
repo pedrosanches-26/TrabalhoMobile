@@ -1,7 +1,8 @@
 package br.com.pratodasemana.data
 
+import br.com.pratodasemana.data.local.RecipeTranslationDto
 import br.com.pratodasemana.data.remote.RecipeDto
-import br.com.pratodasemana.data.remote.RecipeSearchResponseDto
+import br.com.pratodasemana.data.remote.RecipeListResponseDto
 import br.com.pratodasemana.data.remote.toDomain
 import br.com.pratodasemana.data.remote.toSummary
 import kotlinx.serialization.json.Json
@@ -33,7 +34,7 @@ class RecipeMapperTest {
             "prepTimeMinutes":20,"cookTimeMinutes":15,"rating":4.6}],"total":1,"skip":0,"limit":1}
         """.trimIndent()
 
-        val summary = json.decodeFromString(RecipeSearchResponseDto.serializer(), body).recipes.single().toSummary()
+        val summary = json.decodeFromString(RecipeListResponseDto.serializer(), body).recipes.single().toSummary()
 
         assertEquals(35, summary.totalTimeMinutes)
         assertEquals("https://x/1.webp", summary.imageUrl)
@@ -61,5 +62,42 @@ class RecipeMapperTest {
         assertNull(recipe.servings)
         assertNull(recipe.rating)
         assertEquals(listOf("Flour"), recipe.ingredients)
+    }
+
+    @Test
+    fun `traducao substitui nome, ingredientes, modo de preparo, origem e dificuldade`() {
+        val dto = RecipeDto(
+            id = 1,
+            name = "Classic Margherita Pizza",
+            cuisine = "Italian",
+            difficulty = "Easy",
+            ingredients = listOf("Pizza dough"),
+            instructions = listOf("Bake it."),
+        )
+        val translation = RecipeTranslationDto(
+            id = 1,
+            name = "Pizza Margherita Clássica",
+            ingredients = listOf("Massa de pizza"),
+            instructions = listOf("Asse no forno."),
+        )
+
+        val recipe = dto.toDomain(translation)
+
+        assertEquals("Pizza Margherita Clássica", recipe.name)
+        assertEquals(listOf("Massa de pizza"), recipe.ingredients)
+        assertEquals(listOf("Asse no forno."), recipe.instructions)
+        assertEquals("Italiana", recipe.cuisine)
+        assertEquals("Fácil", recipe.difficulty)
+    }
+
+    @Test
+    fun `sem traducao os textos originais sao mantidos`() {
+        val dto = RecipeDto(id = 99, name = "New Recipe", cuisine = "Unknown", ingredients = listOf("Rice"))
+
+        val recipe = dto.toDomain(translation = null)
+
+        assertEquals("New Recipe", recipe.name)
+        assertEquals("Unknown", recipe.cuisine)
+        assertEquals(listOf("Rice"), recipe.ingredients)
     }
 }

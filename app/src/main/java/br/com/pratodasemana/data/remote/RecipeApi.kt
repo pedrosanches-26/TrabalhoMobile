@@ -7,12 +7,15 @@ import retrofit2.http.Query
 /** Endpoints públicos da DummyJSON (https://dummyjson.com/docs/recipes). Não exigem chave de API. */
 interface RecipeApi {
 
-    @GET("recipes/search")
-    suspend fun searchRecipes(
-        @Query("q") query: String,
+    /**
+     * Lista todas as receitas (são 50). A busca é feita no app, porque a busca da API só
+     * entende os nomes em inglês e o app mostra (e busca) os nomes em português.
+     */
+    @GET("recipes")
+    suspend fun getRecipes(
         @Query("limit") limit: Int = 0,
         @Query("select") fields: String = SUMMARY_FIELDS,
-    ): RecipeSearchResponseDto
+    ): RecipeListResponseDto
 
     @GET("recipes/{id}")
     suspend fun getRecipe(@Path("id") id: Int): RecipeDto

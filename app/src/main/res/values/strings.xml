@@ -43,7 +43,7 @@
     <string name="recipes_empty_message">Não há receitas para “%1$s”. Tente outro nome, como “pasta” ou “chicken”.</string>
     <string name="recipes_empty_catalog">Nenhuma receita está disponível agora. Tente de novo mais tarde.</string>
     <string name="search_label">Buscar receita</string>
-    <string name="search_placeholder">Ex.: pizza, chicken, salad</string>
+    <string name="search_placeholder">Ex.: pizza, frango, salada</string>
     <plurals name="recipes_count">
         <item quantity="one">%1$d receita</item>
         <item quantity="many">%1$d receitas</item>

@@ -62,7 +62,10 @@ acompanhar o plano da semana**.
 Fluxo completo: **buscar** (API) → **ver detalhes** (API) → **agendar** (formulário) → **salvar** no aparelho →
 **ver o plano**, que continua salvo depois de fechar e abrir o app.
 
-O catálogo da API é em **inglês**: busque por *pizza*, *chicken*, *pasta*, *salad*…
+**Tudo aparece em português.** A API DummyJSON só tem receitas em inglês, então o app leva junto a tradução das
+50 receitas (`app/src/main/assets/receitas_pt.json`). A camada `data` busca os dados na API e troca nome,
+ingredientes, modo de preparo, origem e dificuldade pelos textos em português. A busca aceita português, sem
+diferenciar maiúsculas e acentos: experimente *pizza*, *frango*, *salada*, *macarrao*…
 
 ---
 
@@ -74,12 +77,13 @@ ui (telas Compose)  ──▶  ViewModel (UiState em StateFlow)  ──▶  doma
                                        data (implementações) ─────────────┘
                                          ├─ remote: Retrofit + kotlinx.serialization (API DummyJSON)
                                          └─ local:  DataStore com arquivo JSON (plano da semana)
+                                                    + traduções em português (assets/receitas_pt.json)
 ```
 
 - **`domain`**: modelos (`Recipe`, `RecipeSummary`, `PlannedMeal`, `WeekDay`, `DataError`) e interfaces dos repositórios.
   É Kotlin puro: **não depende de Android, de JSON nem da interface**.
-- **`data`**: DTOs `@Serializable` da API (`RecipeDto`), registros `@Serializable` salvos em disco (`MealPlanRecord`)
-  e os **mapeadores** que os convertem para o domínio. Os DTOs nunca saem da camada de dados.
+- **`data`**: DTOs `@Serializable` da API (`RecipeDto`), registros `@Serializable` salvos em disco (`MealPlanRecord`),
+  as traduções (`RecipeTranslations`) e os **mapeadores** que convertem tudo para o domínio, já em português. Os DTOs nunca saem da camada de dados.
 - **`ui`**: telas, `ViewModel`s e estados de tela. Cada tela recebe um `UiState` e envia eventos ao `ViewModel`
   (**fluxo unidirecional de dados**).
 - **`di/AppContainer`**: injeção de dependências manual. Cria as dependências uma vez e entrega as interfaces.
@@ -98,7 +102,7 @@ ui (telas Compose)  ──▶  ViewModel (UiState em StateFlow)  ──▶  doma
 | Feedback para cada estado | `LoadingState`, `ErrorState` (com **Tentar novamente**), `EmptyState` e conteúdo, em `ui/common/StateViews.kt`. Usados nas 4 telas, com mensagens diferentes para sem internet, não encontrado e erro inesperado. |
 | Navigation 3 em uma única `Activity` | `MainActivity` (única Activity), `ui/navigation/Routes.kt` (rotas `@Serializable` que implementam `NavKey`) e `AppNavigation.kt` (`rememberNavBackStack`, `NavDisplay`, `entryProvider`, ViewModel por entrada). |
 | Valores opcionais (`String?`, `Int?`) | Campos opcionais da API (`cuisine`, `prepTimeMinutes`, `rating`, `imageUrl`, `servings`…) viram `null` nos mapeadores e a UI mostra um texto padrão (`ui/common/RecipeFormat.kt`). A observação do plano é `String?`, e o dia ainda não escolhido no formulário é `WeekDay?`. |
-| `kotlinx.serialization` | Desserialização do JSON da API (`data/remote/RecipeDtos.kt` + conversor do Retrofit). Serialização e desserialização do plano salvo (`data/local/MealPlanSerializer.kt`). Rotas da navegação `@Serializable`. |
+| `kotlinx.serialization` | Desserialização do JSON da API (`data/remote/RecipeDtos.kt` + conversor do Retrofit). Serialização e desserialização do plano salvo (`data/local/MealPlanSerializer.kt`). Leitura das traduções (`data/local/RecipeTranslations.kt`). Rotas da navegação `@Serializable`. |
 | Dados sensíveis fora do repositório | O projeto não usa chave, senha nem token. `.gitignore` bloqueia `local.properties`, `secrets.properties`, `.env` e chaves de assinatura. |
 | Dados sensíveis fora dos logs | O app não escreve nada no Logcat (não há `Log.*` nem `println`) e o OkHttp não tem interceptor de log, então URLs e respostas não são registradas. |
 

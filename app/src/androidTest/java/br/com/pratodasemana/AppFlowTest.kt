@@ -83,7 +83,7 @@ class AppFlowTest {
     }
 
     private companion object {
-        const val PIZZA = "Classic Margherita Pizza"
+        const val PIZZA = "Pizza Margherita Clássica"
         const val NETWORK_TIMEOUT_MILLIS = 30_000L
     }
 }

@@ -1,0 +1,1087 @@
+[
+ {
+  "id": 1,
+  "name": "Pizza Margherita Clássica",
+  "ingredients": [
+   "Massa de pizza",
+   "Molho de tomate",
+   "Muçarela de búfala fresca",
+   "Folhas de manjericão fresco",
+   "Azeite de oliva",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Preaqueça o forno a 245 °C.",
+   "Abra a massa de pizza e espalhe o molho de tomate de maneira uniforme.",
+   "Cubra com fatias de muçarela fresca e folhas de manjericão fresco.",
+   "Regue com azeite e tempere com sal e pimenta.",
+   "Asse no forno preaquecido por 12 a 15 minutos ou até a borda ficar dourada.",
+   "Corte em fatias e sirva quente."
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Legumes Salteados com Tofu",
+  "ingredients": [
+   "Tofu em cubos",
+   "Floretes de brócolis",
+   "Cenouras fatiadas",
+   "Pimentões fatiados",
+   "Molho shoyu",
+   "Gengibre picado",
+   "Alho picado",
+   "Óleo de gergelim",
+   "Arroz cozido para servir"
+  ],
+  "instructions": [
+   "Em uma wok, aqueça o óleo de gergelim em fogo médio-alto.",
+   "Adicione o gengibre e o alho picados e refogue até ficarem perfumados.",
+   "Acrescente o tofu em cubos e salteie até dourar.",
+   "Adicione o brócolis, as cenouras e os pimentões. Cozinhe até os legumes ficarem macios, mas ainda crocantes.",
+   "Despeje o shoyu sobre o salteado e misture bem.",
+   "Sirva sobre o arroz cozido."
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Cookies com Gotas de Chocolate",
+  "ingredients": [
+   "Farinha de trigo",
+   "Manteiga amolecida",
+   "Açúcar mascavo",
+   "Açúcar refinado",
+   "Ovos",
+   "Extrato de baunilha",
+   "Bicarbonato de sódio",
+   "Sal",
+   "Gotas de chocolate"
+  ],
+  "instructions": [
+   "Preaqueça o forno a 180 °C.",
+   "Em uma tigela, bata a manteiga amolecida com o açúcar mascavo e o açúcar refinado até formar um creme.",
+   "Adicione os ovos um a um, batendo bem, e depois misture o extrato de baunilha.",
+   "Misture a farinha, o bicarbonato e o sal. Acrescente aos poucos aos ingredientes líquidos.",
+   "Incorpore delicadamente as gotas de chocolate.",
+   "Coloque colheradas (de sopa) cheias de massa em assadeiras sem untar.",
+   "Asse por 10 a 12 minutos ou até as bordas ficarem douradas.",
+   "Deixe os cookies esfriarem na assadeira por alguns minutos antes de transferi-los para uma grade."
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Macarrão Alfredo com Frango",
+  "ingredients": [
+   "Macarrão fettuccine",
+   "Peito de frango fatiado",
+   "Creme de leite fresco",
+   "Queijo parmesão ralado",
+   "Alho picado",
+   "Manteiga",
+   "Sal e pimenta a gosto",
+   "Salsinha fresca para decorar"
+  ],
+  "instructions": [
+   "Cozinhe o fettuccine conforme as instruções da embalagem.",
+   "Em uma frigideira, refogue o frango fatiado na manteiga até ficar bem cozido.",
+   "Adicione o alho picado e refogue até ficar perfumado.",
+   "Despeje o creme de leite fresco e o parmesão ralado. Mexa até o queijo derreter.",
+   "Tempere com sal e pimenta a gosto.",
+   "Misture o molho Alfredo ao macarrão cozido.",
+   "Decore com salsinha fresca antes de servir."
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Frango com Salsa de Manga",
+  "ingredients": [
+   "Sobrecoxas de frango",
+   "Manga em cubos",
+   "Cebola roxa bem picada",
+   "Coentro picado",
+   "Suco de limão",
+   "Pimenta jalapeño picada",
+   "Sal e pimenta a gosto",
+   "Arroz cozido para servir"
+  ],
+  "instructions": [
+   "Tempere as sobrecoxas de frango com sal e pimenta.",
+   "Grelhe ou asse o frango até ficar bem cozido.",
+   "Em uma tigela, misture a manga em cubos, a cebola roxa picada, o coentro, a jalapeño picada e o suco de limão.",
+   "Corte o frango cozido em cubos e misture com a salsa de manga.",
+   "Sirva sobre o arroz cozido."
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Salada de Quinoa com Abacate",
+  "ingredients": [
+   "Quinoa cozida",
+   "Abacate em cubos",
+   "Tomates-cereja cortados ao meio",
+   "Pepino em cubos",
+   "Pimentão vermelho em cubos",
+   "Queijo feta esfarelado",
+   "Molho vinagrete de limão",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Em uma tigela grande, misture a quinoa cozida, o abacate em cubos, os tomates-cereja cortados ao meio, o pepino em cubos, o pimentão vermelho em cubos e o queijo feta esfarelado.",
+   "Regue com o vinagrete de limão e misture bem.",
+   "Tempere com sal e pimenta a gosto.",
+   "Leve à geladeira antes de servir."
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Bruschetta de Tomate e Manjericão",
+  "ingredients": [
+   "Baguete fatiada",
+   "Tomates em cubos",
+   "Manjericão fresco picado",
+   "Dentes de alho picados",
+   "Redução de balsâmico",
+   "Azeite de oliva",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Preaqueça o forno a 190 °C.",
+   "Disponha as fatias de baguete em uma assadeira e toste no forno até dourarem.",
+   "Em uma tigela, misture os tomates em cubos, o manjericão fresco picado, o alho picado e um fio de azeite.",
+   "Tempere com sal e pimenta a gosto.",
+   "Cubra cada fatia de baguete tostada com a mistura de tomate e manjericão.",
+   "Regue com a redução de balsâmico antes de servir."
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Carne com Brócolis Salteados",
+  "ingredients": [
+   "Contrafilé em fatias finas",
+   "Floretes de brócolis",
+   "Molho shoyu",
+   "Molho de ostra",
+   "Óleo de gergelim",
+   "Alho picado",
+   "Gengibre picado",
+   "Amido de milho",
+   "Arroz branco cozido para servir"
+  ],
+  "instructions": [
+   "Em uma tigela, misture o shoyu, o molho de ostra, o óleo de gergelim e o amido de milho para preparar o molho.",
+   "Em uma wok, salteie a carne em fatias finas até dourar. Retire da wok.",
+   "Na mesma wok, salteie os floretes de brócolis, o alho picado e o gengibre picado.",
+   "Volte a carne para a wok e despeje o molho sobre a mistura.",
+   "Mexa até que tudo fique envolvido no molho e bem aquecido.",
+   "Sirva sobre o arroz branco cozido."
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Salada Caprese",
+  "ingredients": [
+   "Tomates fatiados",
+   "Muçarela de búfala fresca fatiada",
+   "Folhas de manjericão fresco",
+   "Redução de balsâmico",
+   "Azeite de oliva extravirgem",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Disponha fatias de tomate e de muçarela fresca, alternadas, em uma travessa.",
+   "Coloque folhas de manjericão fresco entre as fatias.",
+   "Regue com a redução de balsâmico e o azeite extravirgem.",
+   "Tempere com sal e pimenta a gosto.",
+   "Sirva imediatamente como uma salada refrescante."
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Macarrão com Camarão ao Alho e Vinho",
+  "ingredients": [
+   "Macarrão linguine",
+   "Camarão limpo e sem tripa",
+   "Alho picado",
+   "Vinho branco",
+   "Suco de limão",
+   "Pimenta calabresa em flocos",
+   "Salsinha fresca picada",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Cozinhe o linguine conforme as instruções da embalagem.",
+   "Em uma frigideira, refogue o alho picado no azeite até ficar perfumado.",
+   "Adicione o camarão e cozinhe até ficar rosado e opaco.",
+   "Despeje o vinho branco e o suco de limão. Deixe ferver em fogo baixo até o molho engrossar levemente.",
+   "Tempere com a pimenta calabresa, o sal e a pimenta.",
+   "Misture o linguine cozido ao molho de camarão.",
+   "Decore com salsinha fresca picada antes de servir."
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Biryani de Frango",
+  "ingredients": [
+   "Arroz basmati",
+   "Frango cortado em pedaços",
+   "Cebolas em fatias finas",
+   "Tomates picados",
+   "Iogurte",
+   "Pasta de gengibre e alho",
+   "Masala para biryani",
+   "Pimentas verdes fatiadas",
+   "Folhas de coentro fresco",
+   "Folhas de hortelã",
+   "Ghee (manteiga clarificada)",
+   "Sal a gosto"
+  ],
+  "instructions": [
+   "Tempere o frango com o iogurte, a pasta de gengibre e alho, o masala para biryani e sal, e deixe marinar.",
+   "Em uma panela, refogue as cebolas fatiadas até dourarem. Reserve metade para usar depois.",
+   "Faça camadas na panela com o frango marinado, os tomates picados, metade das cebolas fritas e o arroz.",
+   "Cubra com o ghee, as pimentas verdes, as folhas de coentro, as folhas de hortelã e o restante das cebolas fritas.",
+   "Tampe e cozinhe em fogo baixo até o arroz ficar bem cozido e perfumado.",
+   "Sirva quente, decorado com mais folhas de coentro e hortelã."
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Karahi de Frango",
+  "ingredients": [
+   "Frango cortado em pedaços",
+   "Tomates picados",
+   "Pimentas verdes fatiadas",
+   "Gengibre em tiras finas (julienne)",
+   "Alho picado",
+   "Coentro em pó",
+   "Cominho em pó",
+   "Pimenta vermelha em pó",
+   "Garam masala",
+   "Óleo de cozinha",
+   "Folhas de coentro fresco",
+   "Sal a gosto"
+  ],
+  "instructions": [
+   "Em uma wok (karahi), aqueça o óleo e refogue o alho picado até dourar.",
+   "Junte os pedaços de frango e cozinhe até dourarem por todos os lados.",
+   "Acrescente os tomates picados, as pimentas verdes, o gengibre e os temperos. Cozinhe até os tomates amolecerem.",
+   "Tampe e cozinhe em fogo baixo até o frango ficar macio e o óleo se separar do masala.",
+   "Decore com folhas de coentro fresco e sirva quente com naan ou arroz."
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Aloo Keema",
+  "ingredients": [
+   "Carne bovina moída",
+   "Batatas descascadas e cortadas em cubos",
+   "Cebolas picadas finamente",
+   "Tomates picados",
+   "Pasta de gengibre e alho",
+   "Cominho em pó",
+   "Coentro em pó",
+   "Cúrcuma em pó",
+   "Pimenta vermelha em pó",
+   "Óleo de cozinha",
+   "Folhas de coentro fresco",
+   "Sal a gosto"
+  ],
+  "instructions": [
+   "Em uma frigideira, aqueça o óleo e refogue as cebolas picadas até dourarem.",
+   "Adicione a pasta de gengibre e alho e refogue até ficar perfumado.",
+   "Junte a carne moída e cozinhe até dourar. Escorra o excesso de óleo, se necessário.",
+   "Acrescente as batatas em cubos, os tomates picados e os temperos. Misture bem.",
+   "Tampe e cozinhe em fogo baixo até as batatas ficarem macias e o masala bem cozido.",
+   "Decore com folhas de coentro fresco e sirva quente com naan ou arroz."
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Chapli Kebab",
+  "ingredients": [
+   "Carne bovina moída",
+   "Cebolas picadas finamente",
+   "Tomates picados finamente",
+   "Pimentas verdes picadas",
+   "Folhas de coentro picadas",
+   "Sementes de romã",
+   "Pasta de gengibre e alho",
+   "Cominho em pó",
+   "Coentro em pó",
+   "Pimenta vermelha em pó",
+   "Ovo",
+   "Óleo de cozinha",
+   "Sal a gosto"
+  ],
+  "instructions": [
+   "Em uma tigela grande, misture a carne moída, as cebolas picadas, os tomates, as pimentas verdes, as folhas de coentro e as sementes de romã.",
+   "Adicione a pasta de gengibre e alho, o cominho em pó, o coentro em pó, a pimenta vermelha em pó e o sal. Misture bem.",
+   "Acrescente o ovo para dar liga à mistura e modele kebabs redondos e achatados.",
+   "Aqueça o óleo em uma frigideira e frite os kebabs em pouco óleo até dourarem dos dois lados.",
+   "Sirva quente com naan ou chutney de hortelã."
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Saag (Espinafre) com Makki di Roti",
+  "ingredients": [
+   "Folhas de mostarda lavadas e picadas",
+   "Espinafre lavado e picado",
+   "Farinha de milho (makki ka atta)",
+   "Cebolas picadas finamente",
+   "Pimentas verdes picadas",
+   "Gengibre ralado",
+   "Ghee (manteiga clarificada)",
+   "Sal a gosto"
+  ],
+  "instructions": [
+   "Cozinhe as folhas de mostarda e o espinafre até ficarem macios. Escorra e bata até obter uma pasta grossa.",
+   "Em uma panela, refogue no ghee as cebolas picadas, as pimentas verdes e o gengibre ralado até dourarem.",
+   "Adicione a pasta de folhas e cozinhe até engrossar.",
+   "Enquanto isso, sove a farinha de milho com água até formar uma massa. Abra em rotis (pães achatados).",
+   "Asse os rotis em uma chapa até dourarem.",
+   "Sirva o saag quente com o makki di roti e uma colherada de ghee."
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Lámen Japonês",
+  "ingredients": [
+   "Macarrão para lámen",
+   "Caldo de galinha",
+   "Molho de soja (shoyu)",
+   "Mirin",
+   "Óleo de gergelim",
+   "Cogumelos shiitake fatiados",
+   "Acelga chinesa (bok choy) picada",
+   "Cebolinha fatiada",
+   "Ovos cozidos com gema mole",
+   "Fatias de frango grelhado",
+   "Alga marinha (nori)"
+  ],
+  "instructions": [
+   "Cozinhe o macarrão conforme as instruções da embalagem e reserve.",
+   "Em uma panela, junte o caldo de galinha, o shoyu, o mirin e o óleo de gergelim. Deixe levantar fervura e abaixe o fogo.",
+   "Adicione os cogumelos shiitake fatiados e o bok choy picado. Cozinhe até os legumes ficarem macios.",
+   "Divida o macarrão cozido em tigelas e despeje o caldo quente por cima com uma concha.",
+   "Finalize com cebolinha, ovos cozidos com gema mole, fatias de frango grelhado e nori.",
+   "Sirva quente e aproveite um autêntico lámen japonês!"
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Tagine Marroquino de Grão-de-Bico",
+  "ingredients": [
+   "Grão-de-bico cozido",
+   "Tomates picados",
+   "Cenouras cortadas em cubos",
+   "Cebolas picadas finamente",
+   "Alho picado",
+   "Cominho",
+   "Coentro em pó",
+   "Canela",
+   "Páprica",
+   "Caldo de legumes",
+   "Azeitonas",
+   "Coentro fresco picado"
+  ],
+  "instructions": [
+   "Em uma tagine ou panela grande, refogue as cebolas picadas e o alho até ficarem macios.",
+   "Adicione as cenouras em cubos, os tomates picados e o grão-de-bico cozido.",
+   "Tempere com cominho, coentro em pó, canela e páprica. Mexa para envolver bem.",
+   "Despeje o caldo de legumes e deixe levantar fervura em fogo baixo. Cozinhe até as cenouras ficarem macias.",
+   "Junte as azeitonas e decore com coentro fresco antes de servir.",
+   "Sirva este saboroso prato marroquino com cuscuz marroquino ou pão de casca crocante."
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Bibimbap Coreano",
+  "ingredients": [
+   "Arroz branco cozido",
+   "Bulgogi de carne (fatias de carne marinadas e grelhadas)",
+   "Cenouras em tiras finas e salteadas",
+   "Espinafre branqueado e temperado",
+   "Abobrinha fatiada e grelhada",
+   "Brotos de feijão branqueados",
+   "Ovo frito",
+   "Gochujang (pasta coreana de pimenta vermelha)",
+   "Óleo de gergelim",
+   "Gergelim torrado"
+  ],
+  "instructions": [
+   "Coloque o arroz branco cozido em uma tigela.",
+   "Cubra com o bulgogi, as cenouras salteadas, o espinafre temperado, a abobrinha grelhada e os brotos de feijão.",
+   "Coloque um ovo frito por cima e regue com gochujang e óleo de gergelim.",
+   "Polvilhe gergelim torrado antes de servir.",
+   "Misture tudo antes de saborear este delicioso bibimbap coreano!",
+   "Fique à vontade para personalizar com outros legumes ou proteínas."
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Moussaka Grega",
+  "ingredients": [
+   "Berinjelas fatiadas",
+   "Carne de cordeiro ou bovina moída",
+   "Cebolas picadas finamente",
+   "Alho picado",
+   "Tomates triturados",
+   "Vinho tinto",
+   "Canela",
+   "Pimenta-da-jamaica",
+   "Noz-moscada",
+   "Azeite de oliva",
+   "Leite",
+   "Farinha de trigo",
+   "Queijo parmesão",
+   "Gemas de ovo"
+  ],
+  "instructions": [
+   "Preaqueça o forno a 190 °C.",
+   "Doure as fatias de berinjela no azeite. Reserve.",
+   "Na mesma frigideira, refogue as cebolas picadas e o alho até ficarem macios.",
+   "Adicione a carne moída de cordeiro ou bovina e deixe dourar. Junte os tomates triturados, o vinho tinto e os temperos.",
+   "Em outra panela, prepare o molho bechamel: derreta a manteiga, junte a farinha mexendo com um batedor, adicione o leite e cozinhe até engrossar.",
+   "Retire do fogo e misture o queijo parmesão e as gemas.",
+   "Em um refratário, faça camadas de berinjela e da mistura de carne. Cubra com o molho bechamel.",
+   "Asse por 40 a 45 minutos, até dourar. Deixe esfriar um pouco antes de cortar.",
+   "Sirva as fatias de moussaka mornas e aproveite este clássico grego!"
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Frango na Manteiga (Murgh Makhani)",
+  "ingredients": [
+   "Sobrecoxas de frango sem osso e sem pele",
+   "Iogurte",
+   "Pasta de gengibre e alho",
+   "Garam masala",
+   "Pimenta vermelha da Caxemira em pó",
+   "Purê de tomate",
+   "Manteiga",
+   "Creme de leite fresco",
+   "Kasuri methi (folhas secas de feno-grego)",
+   "Açúcar",
+   "Sal a gosto"
+  ],
+  "instructions": [
+   "Deixe as sobrecoxas marinando em uma mistura de iogurte, pasta de gengibre e alho, garam masala e pimenta vermelha da Caxemira em pó.",
+   "Em uma frigideira, derreta a manteiga e doure o frango marinado.",
+   "Adicione o purê de tomate e cozinhe até o óleo se separar. Junte o creme de leite fresco.",
+   "Polvilhe o kasuri methi, o açúcar e o sal. Cozinhe em fogo baixo até o frango ficar bem cozido.",
+   "Sirva este cremoso frango na manteiga com arroz ou naan para uma autêntica experiência paquistanesa/indiana."
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Curry Verde Tailandês",
+  "ingredients": [
+   "Sobrecoxas de frango, sem osso e sem pele",
+   "Pasta de curry verde",
+   "Leite de coco",
+   "Molho de peixe",
+   "Açúcar",
+   "Berinjela fatiada",
+   "Pimentões fatiados",
+   "Folhas de manjericão",
+   "Arroz jasmim para servir"
+  ],
+  "instructions": [
+   "Em uma panela, cozinhe a pasta de curry verde no leite de coco em fogo baixo.",
+   "Adicione o frango, o molho de peixe e o açúcar. Cozinhe até o frango ficar macio.",
+   "Junte a berinjela e os pimentões fatiados. Cozinhe em fogo baixo até os legumes ficarem macios.",
+   "Decore com folhas de manjericão fresco.",
+   "Sirva quente sobre o arroz jasmim e aproveite este clássico tailandês!"
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Lassi de Manga",
+  "ingredients": [
+   "Manga madura, descascada e em cubos",
+   "Iogurte",
+   "Leite",
+   "Mel",
+   "Cardamomo em pó",
+   "Cubos de gelo"
+  ],
+  "instructions": [
+   "No liquidificador, coloque a manga em cubos, o iogurte, o leite, o mel e o cardamomo em pó.",
+   "Bata até obter uma mistura lisa e cremosa.",
+   "Adicione os cubos de gelo e bata novamente até o lassi ficar bem gelado.",
+   "Despeje nos copos e decore com uma pitada de cardamomo.",
+   "Aproveite este refrescante lassi de manga!"
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Tiramisù Italiano",
+  "ingredients": [
+   "Café espresso, passado e frio",
+   "Biscoitos champanhe",
+   "Queijo mascarpone",
+   "Creme de leite fresco",
+   "Açúcar",
+   "Cacau em pó"
+  ],
+  "instructions": [
+   "Em uma tigela, bata o creme de leite fresco até formar picos firmes.",
+   "Em outra tigela, misture o mascarpone e o açúcar até ficar homogêneo.",
+   "Incorpore delicadamente o chantili à mistura de mascarpone.",
+   "Mergulhe os biscoitos champanhe no espresso e arrume-os em camadas em um refratário.",
+   "Espalhe uma camada da mistura de mascarpone sobre os biscoitos.",
+   "Repita as camadas e finalize polvilhando cacau em pó.",
+   "Leve à geladeira por algumas horas antes de servir.",
+   "Delicie-se com este clássico tiramisù italiano!"
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Kebab Turco",
+  "ingredients": [
+   "Carne moída de cordeiro ou bovina",
+   "Cebolas raladas",
+   "Alho picado",
+   "Salsinha picada finamente",
+   "Cominho",
+   "Coentro em pó",
+   "Pimenta calabresa",
+   "Sal e pimenta-do-reino a gosto",
+   "Pão sírio para servir",
+   "Molho de tahine"
+  ],
+  "instructions": [
+   "Em uma tigela, misture a carne moída, as cebolas raladas, o alho picado, a salsinha picada e os temperos.",
+   "Modele a mistura no formato de kebabs e grelhe até ficarem bem cozidos.",
+   "Sirva os kebabs sobre o pão sírio com um fio de molho de tahine.",
+   "Aproveite estes saborosos kebabs turcos com seus acompanhamentos favoritos."
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Smoothie de Mirtilo e Banana",
+  "ingredients": [
+   "Mirtilos frescos ou congelados",
+   "Banana descascada e fatiada",
+   "Iogurte grego",
+   "Leite de amêndoas",
+   "Mel",
+   "Sementes de chia (opcional)"
+  ],
+  "instructions": [
+   "No liquidificador, coloque os mirtilos, a banana, o iogurte grego, o leite de amêndoas e o mel.",
+   "Bata até obter uma mistura lisa e cremosa.",
+   "Adicione as sementes de chia para um toque extra de nutrientes e bata rapidamente.",
+   "Despeje em um copo e aproveite este nutritivo smoothie de mirtilo e banana!"
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Milho Mexicano de Rua (Elote)",
+  "ingredients": [
+   "Milho verde na espiga",
+   "Maionese",
+   "Queijo cotija esfarelado",
+   "Pimenta em pó",
+   "Gomos de limão"
+  ],
+  "instructions": [
+   "Grelhe ou asse as espigas de milho até os grãos ficarem levemente tostados.",
+   "Pincele cada espiga com maionese e polvilhe o queijo cotija esfarelado e a pimenta em pó.",
+   "Sirva com gomos de limão para espremer por cima.",
+   "Aproveite este delicioso e saboroso milho mexicano de rua!"
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Borscht Russo",
+  "ingredients": [
+   "Beterrabas descascadas e raladas",
+   "Repolho fatiado fino",
+   "Batatas em cubos",
+   "Cebolas picadas finamente",
+   "Cenouras raladas",
+   "Extrato de tomate",
+   "Caldo de carne ou de legumes",
+   "Alho picado",
+   "Folhas de louro",
+   "Creme azedo (sour cream) para servir"
+  ],
+  "instructions": [
+   "Em uma panela, refogue a cebola picada e o alho até ficarem macios.",
+   "Adicione a beterraba ralada, o repolho, as batatas em cubos, a cenoura ralada e o extrato de tomate.",
+   "Despeje o caldo e adicione as folhas de louro. Cozinhe em fogo baixo até os legumes ficarem macios.",
+   "Sirva quente com uma colherada de creme azedo por cima.",
+   "Aproveite os sabores reconfortantes deste borscht russo!"
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Masala Dosa do Sul da Índia",
+  "ingredients": [
+   "Massa de dosa (massa fermentada de arroz e urad dal)",
+   "Batatas cozidas e amassadas",
+   "Cebolas picadas finamente",
+   "Sementes de mostarda",
+   "Sementes de cominho",
+   "Folhas de curry",
+   "Cúrcuma em pó",
+   "Pimentas verdes picadas",
+   "Ghee",
+   "Chutney de coco para servir"
+  ],
+  "instructions": [
+   "Em uma frigideira, aqueça o ghee e adicione as sementes de mostarda, as sementes de cominho e as folhas de curry.",
+   "Adicione a cebola picada, as pimentas verdes e a cúrcuma em pó. Refogue até a cebola dourar.",
+   "Junte as batatas cozidas e amassadas. Cozinhe até ficar tudo bem misturado e temperado.",
+   "Espalhe a massa de dosa em uma chapa quente para fazer panquecas finas.",
+   "Coloque uma colherada do recheio de batata no centro, dobre e sirva quente.",
+   "Acompanhe com chutney de coco para uma deliciosa refeição do sul da Índia."
+  ]
+ },
+ {
+  "id": 29,
+  "name": "Wrap de Falafel Libanês",
+  "ingredients": [
+   "Bolinhos de falafel",
+   "Wraps integrais ou tradicionais",
+   "Tomates em cubos",
+   "Pepinos fatiados",
+   "Cebolas roxas em fatias finas",
+   "Alface fatiada fina",
+   "Molho de tahine",
+   "Salsinha fresca picada"
+  ],
+  "instructions": [
+   "Aqueça os bolinhos de falafel conforme as instruções da embalagem.",
+   "Coloque uma porção generosa de falafel no centro de cada wrap.",
+   "Cubra com os tomates em cubos, os pepinos fatiados, a cebola roxa, a alface e a salsinha fresca.",
+   "Regue com o molho de tahine e enrole bem firme.",
+   "Aproveite este wrap de falafel libanês recheado de ingredientes frescos e saborosos!"
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Caipirinha Brasileira",
+  "ingredients": [
+   "Cachaça (aguardente de cana brasileira)",
+   "Limão cortado em gomos",
+   "Açúcar refinado",
+   "Cubos de gelo"
+  ],
+  "instructions": [
+   "Em um copo, amasse os gomos de limão com o açúcar para liberar o suco.",
+   "Encha o copo com cubos de gelo.",
+   "Despeje a cachaça sobre o gelo e mexa bem.",
+   "Beba e aproveite o sabor refrescante da caipirinha brasileira!",
+   "Ajuste o açúcar e o limão a seu gosto."
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Patatas Bravas Espanholas",
+  "ingredients": [
+   "Batatas cortadas em cubos",
+   "Azeite de oliva",
+   "Alho picado",
+   "Páprica defumada",
+   "Molho de tomate",
+   "Maionese",
+   "Molho de pimenta",
+   "Salsinha fresca picada"
+  ],
+  "instructions": [
+   "Preaqueça o forno a 220 °C.",
+   "Misture as batatas em cubos com o azeite, o alho picado e a páprica defumada. Asse até ficarem crocantes.",
+   "Em uma panela pequena, aqueça o molho de tomate, a maionese e o molho de pimenta. Mexa até aquecer.",
+   "Regue as batatas assadas com o molho e decore com salsinha fresca.",
+   "Sirva estas saborosas Patatas Bravas Espanholas como um delicioso aperitivo."
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Rolinhos Primavera Frescos Vietnamitas",
+  "ingredients": [
+   "Folhas de papel de arroz",
+   "Camarão cozido e fatiado",
+   "Macarrão de arroz (bifum) cozido",
+   "Folhas de alface",
+   "Cenouras cortadas em julienne",
+   "Pepino cortado em julienne",
+   "Folhas de hortelã fresca",
+   "Molho de amendoim para acompanhar"
+  ],
+  "instructions": [
+   "Mergulhe as folhas de papel de arroz em água morna para amolecer.",
+   "Coloque uma folha sobre uma superfície plana e recheie com camarão, macarrão de arroz, alface, cenoura, pepino e folhas de hortelã.",
+   "Dobre as laterais da folha e enrole bem firme para fechar.",
+   "Sirva estes Rolinhos Primavera Frescos Vietnamitas com molho de amendoim.",
+   "Aproveite estes rolinhos leves e refrescantes como uma deliciosa entrada ou petisco."
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Salada Mediterrânea de Quinoa",
+  "ingredients": [
+   "Quinoa cozida",
+   "Tomates-cereja cortados ao meio",
+   "Pepino em cubos",
+   "Azeitonas Kalamata fatiadas",
+   "Cebola roxa picada finamente",
+   "Queijo feta esfarelado",
+   "Salsinha fresca picada",
+   "Molho vinagrete de limão"
+  ],
+  "instructions": [
+   "Em uma tigela grande, misture a quinoa cozida, os tomates-cereja, o pepino, as azeitonas, a cebola roxa, o queijo feta e a salsinha.",
+   "Regue com o molho vinagrete de limão e misture bem.",
+   "Leve à geladeira antes de servir. Esta Salada Mediterrânea de Quinoa é perfeita como um acompanhamento refrescante."
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Sorvete Japonês de Chá Verde Matcha",
+  "ingredients": [
+   "Creme de leite fresco",
+   "Leite integral",
+   "Açúcar refinado",
+   "Chá verde matcha em pó",
+   "Gemas de ovo"
+  ],
+  "instructions": [
+   "Em uma panela, aqueça o creme de leite fresco, o leite integral e o açúcar até começar a soltar vapor.",
+   "Adicione o matcha em pó, batendo com um batedor de arame até incorporar completamente.",
+   "Em outra tigela, bata as gemas. Despeje aos poucos a mistura de leite quente sobre as gemas, batendo sem parar.",
+   "Volte a mistura para a panela e aqueça até engrossar. Não deixe ferver.",
+   "Coe a mistura e deixe esfriar. Bata em uma sorveteira conforme as instruções do fabricante.",
+   "Congele até ficar firme. Delicie-se com a cremosidade do Sorvete Japonês de Chá Verde Matcha!"
+  ]
+ },
+ {
+  "id": 35,
+  "name": "Brigadeiros de Chocolate",
+  "ingredients": [
+   "Leite condensado",
+   "Chocolate em pó",
+   "Manteiga sem sal",
+   "Chocolate granulado"
+  ],
+  "instructions": [
+   "Em uma panela, misture o leite condensado, o chocolate em pó e a manteiga sem sal.",
+   "Cozinhe em fogo médio, mexendo sempre, até a mistura engrossar e desgrudar do fundo da panela.",
+   "Deixe a mistura esfriar. Unte as mãos com manteiga e enrole em bolinhas.",
+   "Passe os brigadeiros no chocolate granulado.",
+   "Estes Brigadeiros de Chocolate são um docinho irresistível!"
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Enchiladas Mexicanas de Frango",
+  "ingredients": [
+   "Peitos de frango cozidos e desfiados",
+   "Tortilhas de milho",
+   "Molho para enchilada",
+   "Feijão-preto escorrido e lavado",
+   "Milho em grãos",
+   "Mix de queijos mexicanos ralados",
+   "Coentro fresco picado",
+   "Creme azedo para servir"
+  ],
+  "instructions": [
+   "Preaqueça o forno a 190 °C.",
+   "Em uma tigela, misture o frango desfiado com o feijão-preto, o milho e o coentro picado.",
+   "Recheie cada tortilha de milho com a mistura de frango e enrole bem firme.",
+   "Coloque as enchiladas enroladas em uma assadeira, cubra com o molho para enchilada e polvilhe o queijo ralado.",
+   "Asse até o queijo derreter e borbulhar.",
+   "Sirva quente com uma colherada de creme azedo. Aproveite estas deliciosas Enchiladas Mexicanas de Frango!"
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Curry Tailandês de Camarão com Coco",
+  "ingredients": [
+   "Camarão descascado e limpo",
+   "Leite de coco",
+   "Pasta de curry vermelho",
+   "Molho de peixe",
+   "Açúcar",
+   "Pimentões fatiados",
+   "Abobrinha fatiada",
+   "Folhas de manjericão fresco",
+   "Arroz jasmim para servir"
+  ],
+  "instructions": [
+   "Em uma panela, cozinhe em fogo baixo o leite de coco com a pasta de curry vermelho, o molho de peixe e o açúcar.",
+   "Adicione os pimentões e a abobrinha fatiados. Cozinhe até os legumes ficarem macios.",
+   "Adicione o camarão e cozinhe até ficar rosado e opaco.",
+   "Junte as folhas de manjericão fresco e misture.",
+   "Sirva este Curry Tailandês de Camarão com Coco sobre arroz jasmim para uma refeição cheia de sabor."
+  ]
+ },
+ {
+  "id": 38,
+  "name": "Spanakopita Grega",
+  "ingredients": [
+   "Massa filo",
+   "Espinafre picado e cozido",
+   "Queijo feta esfarelado",
+   "Cebolas picadas finamente",
+   "Ovos",
+   "Azeite de oliva",
+   "Endro picado",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Preaqueça o forno a 190 °C.",
+   "Em uma tigela, misture o espinafre cozido e picado com o feta esfarelado, a cebola picada, os ovos batidos, o azeite, o endro, o sal e a pimenta.",
+   "Arrume folhas de massa filo em camadas em uma assadeira, pincelando cada camada com azeite.",
+   "Espalhe a mistura de espinafre e feta sobre as camadas de massa filo.",
+   "Cubra com mais camadas de massa filo, pincelando cada uma com azeite.",
+   "Asse até dourar. Corte em pedaços e sirva esta deliciosa Spanakopita Grega!"
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Salada Marroquina de Cuscuz",
+  "ingredients": [
+   "Cuscuz marroquino cozido",
+   "Grão-de-bico cozido",
+   "Tomates-cereja cortados ao meio",
+   "Pepino em cubos",
+   "Cebola roxa picada finamente",
+   "Folhas de hortelã fresca picadas",
+   "Queijo feta esfarelado",
+   "Molho vinagrete de limão"
+  ],
+  "instructions": [
+   "Em uma tigela grande, misture o cuscuz cozido, o grão-de-bico, os tomates-cereja, o pepino, a cebola roxa, as folhas de hortelã e o feta esfarelado.",
+   "Regue com o molho vinagrete de limão e misture bem.",
+   "Leve à geladeira antes de servir. Esta Salada Marroquina de Cuscuz é um acompanhamento refrescante."
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Mojito Clássico",
+  "ingredients": [
+   "Folhas de hortelã fresca",
+   "Limão cortado em gomos",
+   "Açúcar refinado",
+   "Rum branco",
+   "Água com gás",
+   "Cubos de gelo"
+  ],
+  "instructions": [
+   "Em um copo, macere as folhas de hortelã fresca com o açúcar e os gomos de limão para liberar os sabores.",
+   "Adicione o rum branco e mexa bem.",
+   "Encha o copo com cubos de gelo e complete com água com gás.",
+   "Mexa delicadamente e decore com um raminho de hortelã.",
+   "Saboreie o gosto clássico e refrescante de um Mojito!"
+  ]
+ },
+ {
+  "id": 41,
+  "name": "Bruschetta Caprese",
+  "ingredients": [
+   "Baguete fatiada",
+   "Tomates em cubos",
+   "Muçarela de búfala fresca fatiada",
+   "Folhas de manjericão fresco",
+   "Redução de balsâmico",
+   "Azeite de oliva",
+   "Alho picado",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Preaqueça o forno na função grill.",
+   "Coloque as fatias de baguete em uma assadeira e toste no grill até dourarem.",
+   "Em uma tigela, misture os tomates em cubos, a muçarela fatiada, o alho picado e o manjericão fresco picado.",
+   "Regue com azeite e redução de balsâmico e tempere com sal e pimenta.",
+   "Distribua a mistura de tomate e muçarela sobre as fatias de baguete tostadas.",
+   "Sirva estas deliciosas Bruschettas Caprese como um aperitivo rápido e saboroso."
+  ]
+ },
+ {
+  "id": 42,
+  "name": "Frango Teriyaki Salteado",
+  "ingredients": [
+   "Peito de frango em fatias finas",
+   "Floretes de brócolis",
+   "Pimentões fatiados",
+   "Cenouras em julienne",
+   "Shoyu",
+   "Molho teriyaki",
+   "Óleo de gergelim",
+   "Alho picado",
+   "Gengibre ralado",
+   "Arroz cozido para servir"
+  ],
+  "instructions": [
+   "Em uma wok ou frigideira, aqueça o óleo de gergelim e refogue o alho picado e o gengibre ralado até ficarem perfumados.",
+   "Adicione o frango em fatias finas e cozinhe até dourar.",
+   "Acrescente os floretes de brócolis, os pimentões fatiados e as cenouras em julienne. Cozinhe até os legumes ficarem macios, mas ainda crocantes.",
+   "Despeje o shoyu e o molho teriyaki sobre o salteado. Misture bem.",
+   "Sirva este rápido Frango Teriyaki Salteado sobre arroz cozido para uma refeição deliciosa."
+  ]
+ },
+ {
+  "id": 43,
+  "name": "Salsa de Manga e Abacate",
+  "ingredients": [
+   "Manga em cubos",
+   "Abacate em cubos",
+   "Cebola roxa picadinha",
+   "Coentro picado",
+   "Suco de limão",
+   "Sal e pimenta a gosto",
+   "Tortilhas chips para servir"
+  ],
+  "instructions": [
+   "Em uma tigela, misture a manga em cubos, o abacate em cubos, a cebola roxa picadinha e o coentro picado.",
+   "Regue com suco de limão fresco e tempere com sal e pimenta. Misture delicadamente.",
+   "Sirva esta refrescante Salsa de Manga e Abacate com tortilhas chips para um lanche rápido e saboroso."
+  ]
+ },
+ {
+  "id": 44,
+  "name": "Camarão com Aspargos Salteados",
+  "ingredients": [
+   "Camarões descascados e limpos",
+   "Aspargos aparados e cortados em pedaços",
+   "Shoyu",
+   "Óleo de gergelim",
+   "Alho picado",
+   "Gengibre ralado",
+   "Pimenta calabresa em flocos",
+   "Cebolinha fatiada",
+   "Macarrão ou arroz cozido para servir"
+  ],
+  "instructions": [
+   "Em uma wok ou frigideira, aqueça o óleo de gergelim e refogue o alho picado, o gengibre ralado e a pimenta calabresa até ficarem perfumados.",
+   "Adicione os camarões e cozinhe até ficarem rosados e opacos.",
+   "Acrescente os pedaços de aspargos e cozinhe até ficarem macios, mas ainda crocantes.",
+   "Despeje o shoyu sobre o salteado e misture bem.",
+   "Sirva este rápido Camarão com Aspargos Salteados sobre macarrão ou arroz cozido."
+  ]
+ },
+ {
+  "id": 45,
+  "name": "Pizza Margherita Italiana",
+  "ingredients": [
+   "Massa de pizza",
+   "Tomates em fatias finas",
+   "Muçarela de búfala fresca fatiada",
+   "Folhas de manjericão fresco",
+   "Azeite de oliva",
+   "Alho picado",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Preaqueça o forno na temperatura máxima.",
+   "Abra a massa de pizza em uma superfície enfarinhada e transfira para uma pedra de pizza ou assadeira.",
+   "Pincele a massa com azeite e espalhe o alho picado por toda a superfície.",
+   "Distribua as fatias finas de tomate e as fatias de muçarela fresca sobre a massa.",
+   "Asse até a borda ficar dourada e o queijo derretido e borbulhante.",
+   "Finalize com folhas de manjericão fresco e tempere com sal e pimenta. Corte e sirva esta clássica Pizza Margherita."
+  ]
+ },
+ {
+  "id": 46,
+  "name": "Macarrão ao Pesto com Tomate-Cereja",
+  "ingredients": [
+   "Macarrão penne",
+   "Molho pesto de manjericão",
+   "Tomates-cereja cortados ao meio",
+   "Queijo parmesão ralado",
+   "Sal e pimenta-do-reino a gosto"
+  ],
+  "instructions": [
+   "Cozinhe o penne conforme as instruções da embalagem. Escorra e reserve.",
+   "Em uma panela, aqueça o molho pesto. Adicione o macarrão cozido e misture até envolver por igual.",
+   "Acrescente os tomates-cereja cortados ao meio e cozinhe até amolecerem levemente.",
+   "Tempere com sal e pimenta-do-reino a gosto. Finalize com parmesão ralado.",
+   "Sirva este rápido e saboroso Macarrão ao Pesto com Tomate-Cereja para uma refeição deliciosa."
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Espetinhos de Frango Havaianos",
+  "ingredients": [
+   "Peitos de frango cortados em cubos",
+   "Pedaços de abacaxi",
+   "Pimentões fatiados",
+   "Cebola roxa cortada em gomos",
+   "Shoyu",
+   "Suco de abacaxi",
+   "Ketchup",
+   "Açúcar mascavo",
+   "Alho picado",
+   "Palitos de madeira para espetinho, deixados de molho em água"
+  ],
+  "instructions": [
+   "Preaqueça a churrasqueira ou a grelha.",
+   "Em uma tigela, misture bem o shoyu, o suco de abacaxi, o ketchup, o açúcar mascavo e o alho picado para fazer a marinada.",
+   "Espete os cubos de frango, os pedaços de abacaxi, as fatias de pimentão e os gomos de cebola roxa nos palitos umedecidos.",
+   "Pincele os espetinhos com a marinada e grelhe até o frango estar totalmente cozido.",
+   "Sirva estes Espetinhos de Frango Havaianos com arroz ou como um aperitivo saboroso."
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Sushi de Pepino e Abacate",
+  "ingredients": [
+   "Arroz para sushi temperado",
+   "Folhas de alga nori",
+   "Pepino em julienne",
+   "Abacate fatiado",
+   "Shoyu para molhar",
+   "Gengibre em conserva e wasabi para servir"
+  ],
+  "instructions": [
+   "Coloque uma folha de nori sobre a esteira de bambu para sushi.",
+   "Espalhe o arroz temperado por igual sobre a nori, deixando uma pequena borda livre na parte de cima.",
+   "Distribua o pepino em julienne e o abacate fatiado ao longo da borda inferior do arroz.",
+   "Enrole a nori firmemente a partir de baixo, usando a esteira de bambu para modelar o rolinho.",
+   "Corte o rolinho em pedaços pequenos. Sirva este refrescante Sushi de Pepino e Abacate com shoyu, gengibre em conserva e wasabi."
+  ]
+ },
+ {
+  "id": 49,
+  "name": "Salada Mediterrânea de Grão-de-Bico",
+  "ingredients": [
+   "Grão-de-bico em lata, escorrido e lavado",
+   "Tomates-cereja cortados ao meio",
+   "Pepino em cubos",
+   "Cebola roxa picadinha",
+   "Azeitonas kalamata fatiadas",
+   "Queijo feta esfarelado",
+   "Azeite de oliva",
+   "Suco de limão-siciliano",
+   "Orégano seco",
+   "Sal e pimenta a gosto"
+  ],
+  "instructions": [
+   "Em uma tigela grande, misture o grão-de-bico, os tomates-cereja, o pepino, a cebola roxa, as azeitonas e o queijo feta.",
+   "Em uma tigela pequena, misture bem o azeite, o suco de limão-siciliano, o orégano seco, o sal e a pimenta para fazer o molho.",
+   "Despeje o molho sobre a salada e misture delicadamente.",
+   "Leve à geladeira antes de servir. Aproveite esta rápida e refrescante Salada Mediterrânea de Grão-de-Bico."
+  ]
+ },
+ {
+  "id": 50,
+  "name": "Smoothie de Abacaxi com Coco",
+  "ingredients": [
+   "Pedaços de abacaxi, frescos ou congelados",
+   "Leite de coco",
+   "Iogurte grego",
+   "Banana descascada e fatiada",
+   "Mel",
+   "Cubos de gelo"
+  ],
+  "instructions": [
+   "No liquidificador, coloque os pedaços de abacaxi, o leite de coco, o iogurte grego, a banana e o mel.",
+   "Bata até obter uma mistura lisa e cremosa.",
+   "Adicione os cubos de gelo e bata novamente até o smoothie ficar gelado.",
+   "Despeje em um copo e aproveite todo o sabor tropical deste Smoothie de Abacaxi com Coco!"
+  ]
+ }
+]

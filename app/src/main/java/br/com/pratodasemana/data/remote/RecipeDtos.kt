@@ -8,7 +8,7 @@ import kotlinx.serialization.Serializable
  * Tudo que a API pode omitir tem valor padrão, para o JSON incompleto não quebrar o app.
  */
 @Serializable
-data class RecipeSearchResponseDto(
+data class RecipeListResponseDto(
     val recipes: List<RecipeDto> = emptyList(),
 )
 
