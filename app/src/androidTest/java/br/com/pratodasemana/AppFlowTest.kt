@@ -5,8 +5,10 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Rule
@@ -30,10 +32,23 @@ class AppFlowTest {
         composeRule.waitUntilAtLeastOneExists(hasText(value), timeoutMillis = NETWORK_TIMEOUT_MILLIS)
     }
 
+    /**
+     * Espera o texto aparecer e clica nele. Procura na árvore "não mesclada" porque, em botões como o
+     * ExtendedFloatingActionButton, o texto fica num nó filho; o toque cai dentro do botão do mesmo jeito.
+     */
+    private fun clickText(value: String, scroll: Boolean = false) {
+        composeRule.waitUntil(NETWORK_TIMEOUT_MILLIS) {
+            composeRule.onAllNodesWithText(value, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty()
+        }
+        val node = composeRule.onNodeWithText(value, useUnmergedTree = true)
+        if (scroll) node.performScrollTo()
+        node.performClick()
+    }
+
     private fun openPizzaDetails() {
         composeRule.onNode(hasSetTextAction()).performTextInput("pizza")
         waitForText(PIZZA)
-        composeRule.onNodeWithText(PIZZA).performClick()
+        clickText(PIZZA)
         waitForText(text(R.string.detail_ingredients))
     }
 
@@ -41,10 +56,10 @@ class AppFlowTest {
     fun buscarAgendarEVerNoPlano() {
         openPizzaDetails()
 
-        composeRule.onNodeWithText(text(R.string.action_plan_recipe)).performClick()
+        clickText(text(R.string.action_plan_recipe))
         waitForText(text(R.string.form_day_label))
-        composeRule.onNodeWithText(text(R.string.weekday_wednesday)).performClick()
-        composeRule.onNodeWithText(text(R.string.action_save_plan)).performClick()
+        clickText(text(R.string.weekday_wednesday), scroll = true)
+        clickText(text(R.string.action_save_plan), scroll = true)
 
         waitForText(text(R.string.plan_title))
         composeRule.waitUntilAtLeastOneExists(hasText(PIZZA), timeoutMillis = NETWORK_TIMEOUT_MILLIS)
@@ -54,9 +69,9 @@ class AppFlowTest {
     fun salvarSemEscolherDiaMostraErro() {
         openPizzaDetails()
 
-        composeRule.onNodeWithText(text(R.string.action_plan_recipe)).performClick()
+        clickText(text(R.string.action_plan_recipe))
         waitForText(text(R.string.form_day_label))
-        composeRule.onNodeWithText(text(R.string.action_save_plan)).performClick()
+        clickText(text(R.string.action_save_plan), scroll = true)
 
         waitForText(text(R.string.form_error_day_required))
     }
